@@ -1,0 +1,11 @@
+# downloaded base weights and training runs (big, rebuilt)
+weights/
+runs/
+# built by make_dataset.py (symlinks)
+data/yolo/
+# fetched test photos (attribution in their SOURCES.csv)
+data/real_test/
+# drawn training pictures (rebuilt by synth.py)
+data/synth/
+data/synth_v1/
+data/synth_v1_parts/

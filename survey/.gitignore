@@ -1,0 +1,4 @@
+# survey runs (pictures + json) and plans are rebuilt per rig setup
+runs/
+plan.json
+__pycache__/

@@ -1,0 +1,17 @@
+# lerobot finds this package by its name prefix (lerobot_robot_*) and imports it, which registers
+# --robot.type=so101_remote_shear for every lerobot command. Install once into the `lerobot` env (NOT lerobot-mj4):
+#   ~/miniforge3/envs/lerobot/bin/pip install -e rig/plugin
+# Pattern copied from B.L.U.S.H sim/plugin (commit 5c84f8a).
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_robot_so101_remote_shear"
+version = "0.1.0"
+description = "S.H.E.A.R real rig: the SO-101 follower on the Pi (so101-remote-teleop) with the basil cut point drawn in"
+requires-python = ">=3.10"
+dependencies = ["pyzmq"]
+
+[tool.setuptools]
+packages = ["lerobot_robot_so101_remote_shear"]
