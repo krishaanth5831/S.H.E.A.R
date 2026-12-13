@@ -1,0 +1,27 @@
+{
+ "dictionary": "DICT_4X4_50",
+ "tag_m": 0.04,
+ "centres_m": {
+  "1": [
+   -0.071,
+   0.1145,
+   0.0
+  ],
+  "2": [
+   0.071,
+   0.1145,
+   0.0
+  ],
+  "3": [
+   0.071,
+   -0.1145,
+   0.0
+  ],
+  "4": [
+   -0.071,
+   -0.1145,
+   0.0
+  ]
+ },
+ "note": "mat frame: origin = the cross (pot centre), x right, y up as printed, z out of the paper; made by this repo 2026-12-13, survey/tag/shear_pot_mat_A4.pdf"
+}

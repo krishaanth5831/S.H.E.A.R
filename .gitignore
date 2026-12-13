@@ -29,3 +29,8 @@ sim/plugin/*.egg-info/
 # Empty placeholders the Claude Code sandbox creates in the working directory
 .claude/
 .mcp.json
+
+# pip install -e rig/plugin build artefacts
+rig/plugin/*.egg-info/
+# one session's survey keep-out (survey dropped 2026-12-13)
+survey/setup.json
